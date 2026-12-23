@@ -16,7 +16,7 @@ Instead of functioning as a conventional chatbot, the assistant understands user
 - [4. MCP Server and Tool Integration](#4-mcp-server-and-tool-integration)
 - [5. Technology Stack](#5-technology-stack)
 - [6. My Contributions](#6-my-contributions)
-- [7. Installation and Setup](#9-installation-and-setup)
+- [7. Installation and Setup](#7-installation-and-setup)
 
 ---
 
